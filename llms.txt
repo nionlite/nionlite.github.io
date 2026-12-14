@@ -9,10 +9,11 @@ Contact: support@nionlite.com
 
 ### Contractor Proposals
 
-Contractor Proposals is available for iPhone and iPad. Contractors can capture site photos, enter measurements and rates, draft written design directions on-device, build Good / Better / Best packages, share branded proposal PDFs, and track approvals, deposits, invoices, payments, and closeout.
+Contractor Proposals supports iPhone, iPad and Android; Android public availability begins with the Google Play production rollout. Contractors can capture site photos, enter measurements and rates, draft written design directions on-device, record customer requirements and share one, two or three offers, share branded proposal PDFs, and track approvals, deposits, invoices, payments, and closeout.
 
 Primary page: https://nionlite.com/contractor.html
 App Store: https://apps.apple.com/us/app/contractor-proposals/id6814047447
+Google Play: https://play.google.com/store/apps/details?id=com.nionlite.contractorproposals
 Privacy Policy: https://nionlite.com/contractor-privacy.html
 Terms of Use: https://nionlite.com/contractor-terms.html
 
@@ -21,10 +22,10 @@ Key features:
 - Editable estimates, written scope suggestions, and contractor review before publishing
 - Branded proposal and invoice PDFs, with manually recorded approval and payment status
 - On-device storage, backup file export and restore, and a sample proposal in Settings
-- Monthly and annual Contractor Pro plans, with a 7-day trial for eligible Apple Accounts
+- Monthly and annual Contractor Pro plans, with a 7-day trial for eligible store accounts when offered at checkout
 - Existing projects and published PDFs remain viewable and shareable without Pro
 
-Version 1.0.1 includes the refreshed app icon, clearer selected-tab styling, and clearer trial and billing disclosures.
+Current workflow includes customer minimum requirements, selectable offers, System/Light/Dark appearance settings, detailed calculators, templates and price book, follow-ups and change orders. Pro purchases are managed separately through Apple or Google Play; no automatic cross-store subscription transfer or cloud sync is provided.
 
 ### CUB: Track Daily Mortgage Rate
 
