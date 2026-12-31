@@ -61,95 +61,83 @@
   <main>
     <div class="page-eyebrow">HaulMargin</div>
     <h1>Privacy <em>Policy</em></h1>
-    <p class="updated">Last updated: June 22, 2026</p>
+    <p class="updated">Last updated: December 30, 2026</p>
 
-    <p class="intro">This Privacy Policy explains how NiONlite LLC ("NiONlite", "we", "us", or "our") collects, uses, stores, and protects information when you use HaulMargin ("HaulMargin" or the "App") on iOS, iPadOS, the Apple App Store, or TestFlight. HaulMargin is a freight load profitability calculator for estimating miles, fuel, tolls, operating costs, profit per mile, and minimum rate.</p>
+    <p class="intro">This Privacy Policy describes information processed when you use HaulMargin on iOS or Android, including App Store, TestFlight, Google Play and testing releases. HaulMargin is operated by NiONlite LLC ("NiONlite", "we", "us" or "our"), United States. It helps truckers and freight operators evaluate load offers, estimate truck-route mileage and tolls, compare costs, and review saved loads and actual trip results. Features and availability may differ by platform and version.</p>
 
     <div class="highlight-box">
-      <p><strong>Plain-language summary:</strong> HaulMargin does not require a NiONlite account. Saved load estimates are stored on your device. If you use current location or address suggestions, Apple location, geocoding, and map services may process the information needed to estimate the route. Subscription purchases are handled by Apple through StoreKit.</p>
+      <p><strong>At a glance:</strong> No NiONlite account is required. Saved loads and truck profiles are stored locally, not in a NiONlite-hosted load database. Online address and routing requests send relevant addresses, coordinates and truck parameters to mapping providers. Document recognition runs on-device. Apple or Google handles subscriptions. Android's ML Kit SDK also processes technical diagnostics and usage metrics, as explained below.</p>
     </div>
 
-    <h2>1. Information We Collect</h2>
-    <h3>Information You Enter</h3>
+    <h2>1. Information Processed by the App</h2>
+    <h3>Load, truck and trip information</h3>
+    <p>The App processes the information you enter or confirm: load names and dates; broker or reference information included in a load name or imported offer; origin, pickup and delivery addresses; offered pay; loaded and deadhead miles and tolls; truck dimensions and weight; MPG and entered diesel prices; maintenance, fixed costs, driver pay, dispatch and factoring assumptions; profit targets; load status; planned and actual departure and delivery times; waiting, detention and overnight amounts; and actual revenue, fuel, tolls and other expenses. Saved calculations, truck profiles, recent addresses, preferred defaults, appearance and onboarding preferences are retained in local app storage.</p>
+
+    <h3>Documents, screenshots, receipts and pasted text</h3>
+    <p>You may select photos, screenshots, PDFs or text files, paste offer text, or share supported content into HaulMargin. These materials can contain personal, customer or commercially sensitive information. Select only content you are authorized to use. The App processes document content and proposed extracted fields locally for your review; it does not send documents or recognized text to NiONlite for cloud OCR.</p>
+    <p>iOS uses Apple's on-device recognition frameworks; Android uses Google's ML Kit text recognition. Google states that ML Kit processes recognition inputs and outputs on-device, but sends SDK performance and utilization metrics to Google and may contact Google for SDK updates or compatibility information. See <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML Kit privacy information</a> and <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">Android SDK data disclosures</a>. This technical processing is separate from the document contents.</p>
+    <p>Imports may create temporary files or private inbox copies. Shared items can remain in the import inbox until a load is successfully saved or you remove the item. Removing a load does not necessarily remove the original photo or document, or every separate inbox copy. Explicit paste actions read the content you choose to paste; HaulMargin does not continuously monitor your clipboard.</p>
+
+    <h3>Optional current location</h3>
+    <p>With device permission, HaulMargin can obtain your location to calculate deadhead mileage from your current position. Depending on your permission, this may be precise or approximate. A coordinate used as the trip origin may be retained with a saved estimate. The App does not provide continuous background fleet tracking or maintain a NiONlite-hosted location history. You may enter a starting address instead and revoke location access in device settings.</p>
+
+    <h3>Purchases, support and technical information</h3>
     <ul>
-      <li><strong>Load details</strong>: load name, load date, origin, pickup, dropoff, offered pay, target profit, miles, tolls, fuel price, MPG, maintenance cost, fixed cost, driver pay, dispatch fee, and factoring percentage.</li>
-      <li><strong>Saved estimates</strong>: named estimates you choose to save, including the inputs above and the date they were updated.</li>
-      <li><strong>Support messages</strong>: information you include when emailing support@nionlite.com or sharing feedback from the App.</li>
+      <li><strong>Subscription information:</strong> Apple StoreKit or Google Play Billing provides product details, eligible offers, purchase or transaction identifiers, purchase tokens or signed transaction data, and entitlement status used to verify purchases, restore access and manage Pro features. Store accounts and payment details are handled by the relevant store; NiONlite does not receive full payment card numbers.</li>
+      <li><strong>Support:</strong> If you email us, we receive your email address, message and attachments. Do not send passwords, card details, confidential rate confirmations or documents that are unnecessary for your request.</li>
+      <li><strong>Diagnostics:</strong> Apple, Google and testing services may process crashes, performance data, store activity and feedback according to their settings and policies. ML Kit may collect device and app information, SDK configuration, identifiers, recognition-related performance and usage metrics. See Google's SDK disclosures linked above for details.</li>
+      <li><strong>Review prompts:</strong> The App keeps an on-device count of useful actions to decide when to request a native rating prompt. We do not send this counter to a NiONlite analytics service. Apple or Google controls the rating flow and any review you submit.</li>
     </ul>
 
-    <h3>Information Processed Automatically</h3>
+    <h2>2. Online Address, Route and Toll Requests</h2>
+    <p>Online suggestions, geocoding and route estimation require information to leave your device. On iOS, Apple MapKit, search, geocoding and directions services support address and standard-route features, and HERE supports configured truck routing and toll estimates. Android uses HERE for configured address search, geocoding, truck routes, standard routes and toll estimation.</p>
+    <p>These providers receive the information relevant to the request, such as typed address queries, origin and destination addresses or coordinates, routing mode, and truck height, length and gross weight. Address suggestions can send the query as you type. Network requests also expose technical information such as IP address and request metadata to the provider. The App does not intentionally include your load pay, profit targets or entire imported document in a routing request, but an address extracted from a document will be sent if you use it for online search or routing.</p>
+    <p>Manual addresses are still disclosed to providers when used for an online lookup. To avoid a routing request, do not use online address suggestions or route estimation; enter route miles and tolls manually where available. See <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a> and <a href="https://www.here.com/en-us/privacy" target="_blank" rel="noopener">HERE's Privacy Policy</a>.</p>
+
+    <h2>3. Why Information Is Used</h2>
     <ul>
-      <li><strong>Location</strong>: with your permission, HaulMargin can use your current location to estimate deadhead miles to pickup.</li>
-      <li><strong>Addresses and route data</strong>: the App uses Apple MapKit, geocoding, local search, and directions services to provide address suggestions and mileage estimates.</li>
-      <li><strong>Purchase status</strong>: the App uses Apple StoreKit to load subscription products, process purchases, restore purchases, and determine whether HaulMargin Pro is active.</li>
-      <li><strong>Crash and diagnostic data</strong>: Apple may provide crash logs, diagnostics, app performance information, and TestFlight feedback through App Store Connect or TestFlight tools.</li>
+      <li>To calculate estimated and actual profitability, cost breakdowns, minimum asks, negotiation targets and fuel-price comparisons.</li>
+      <li>To provide requested address, deadhead, truck-route mileage and toll estimates.</li>
+      <li>To import and review offers or receipts and maintain local loads, profiles, preferences, comparisons and weekly reports.</li>
+      <li>To verify subscriptions, unlock Pro access, restore purchases and display store-provided prices and eligible trials.</li>
+      <li>To respond to support and privacy requests, investigate problems, protect services and comply with applicable legal obligations.</li>
     </ul>
 
-    <h3>Information We Do Not Intentionally Collect</h3>
+    <h2>4. Storage, Backups and Security</h2>
+    <p>The current App has no NiONlite account-based cloud sync, central load archive or automatic iOS-to-Android migration. Local data is protected by the device's app-storage and operating-system controls. Keep your device locked, updated and under your control. Online service requests use HTTPS, but no storage or transmission method is completely secure.</p>
+    <p>Android currently disables app cloud backup and excludes app data from its configured device-transfer rules. iOS data may be included in device or computer backups according to Apple settings and system behavior; these are not HaulMargin cloud sync. Do not rely on HaulMargin as your only record. Uninstalling, clearing app storage, losing a device or resetting it can permanently remove local loads. Restoring a subscription does not restore deleted loads.</p>
+
+    <h2>5. Who Receives Information</h2>
     <ul>
-      <li>We do not require you to create a NiONlite account to use HaulMargin.</li>
-      <li>We do not operate a NiONlite-hosted database of your saved load estimates in the current App.</li>
-      <li>We do not collect payment card numbers; Apple handles App Store and in-app purchase payments.</li>
-      <li>We do not sell your personal information.</li>
+      <li><strong>Apple:</strong> distribution, TestFlight, StoreKit billing, device location services, on-device recognition, mapping services, diagnostics and review features used on iOS.</li>
+      <li><strong>Google:</strong> Google Play distribution, billing, purchase restoration, diagnostics and review features, and ML Kit technical metrics on Android. The App uses device location services according to Android permissions.</li>
+      <li><strong>HERE:</strong> online address and route requests and toll estimation on the platforms described above.</li>
+      <li><strong>Email and selected sharing services:</strong> support messages or content that you deliberately send through another app. Their handling is governed by their own policies.</li>
+      <li><strong>Other necessary disclosures:</strong> information we hold may be disclosed to service providers supporting our operations, to meet legal requirements, protect rights and security, or in a business transfer subject to applicable safeguards.</li>
     </ul>
+    <p>We do not sell personal information or use your load records for targeted advertising. We do not include advertising SDKs or a NiONlite-operated behavioral analytics service in the current App. These statements do not mean that Apple, Google, HERE or their SDKs process no technical or service-usage information. See also <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
-    <div class="divider"></div>
+    <h2>6. Retention and Deletion</h2>
+    <p>Local load records, profiles and preferences remain until removed using available app or device controls. Some record-management actions may depend on your version and Pro access, but you do not need a subscription to clear HaulMargin's local data through the operating system: on Android, use the app's storage settings; on iOS, delete the App rather than merely offloading it. Clearing all data is destructive and may remove every saved load. Separate photo/file originals and device backups must be managed separately.</p>
+    <p>NiONlite cannot remotely retrieve or selectively erase records held only on your device. We retain support correspondence and information we receive for as long as reasonably needed to resolve requests, maintain necessary records, protect rights or satisfy legal obligations. Platform transaction, diagnostic and mapping records are subject to the relevant provider's retention practices. Deleting the App or its data does not cancel a subscription.</p>
 
-    <h2>2. How We Use Information</h2>
-    <ul>
-      <li>To calculate load profitability, total costs, net profit, profit per mile, and minimum acceptable rate.</li>
-      <li>To estimate loaded miles and deadhead miles using origin, pickup, dropoff, or current location when enabled.</li>
-      <li>To let you save, open, update, and delete estimates on your device.</li>
-      <li>To provide free and Pro feature access, including subscription status and purchase restoration.</li>
-      <li>To respond to feedback, support, privacy, or legal requests.</li>
-      <li>To diagnose crashes, bugs, and performance issues using Apple-provided diagnostics where available.</li>
-    </ul>
+    <h2>7. Your Choices and Privacy Requests</h2>
+    <p>You can decline or revoke location permission, choose which files or photos to import, avoid online lookup features, manage local records and device backups, and cancel subscriptions through the store where you purchased them. Free users retain read-only access to existing saved loads on their device; Pro is required to create or edit estimates in current releases.</p>
+    <p>Depending on applicable law, you may have rights to request access, correction or deletion of personal information we hold, obtain a copy, or appeal a decision about a privacy request. Email <a href="mailto:support@nionlite.com">support@nionlite.com</a> with the subject "HaulMargin Privacy Request." We may reasonably verify your identity and will respond as required by applicable law. Requests for information independently held by Apple, Google or HERE should also be directed to that provider. We do not discriminate against users for exercising applicable privacy rights.</p>
 
-    <h2>3. Local Storage</h2>
-    <p>HaulMargin stores saved estimates on your device using platform app storage. These saved estimates remain on the device until you delete them in the App, uninstall the App, erase the device, or otherwise remove app data through iOS controls. Because this data is stored locally in the current App, NiONlite may not be able to access or delete it for you.</p>
+    <h2>8. Children, International Processing and Website Links</h2>
+    <p>HaulMargin is intended for freight professionals and is not directed to children under 13. We do not knowingly collect personal information from children under 13. Contact us if you believe a child has sent us personal information.</p>
+    <p>NiONlite is based in the United States, and HaulMargin is currently intended for the United States market. Service providers may process information in other countries under their policies and applicable law. Opening external links uses your browser or another app. These policy pages load fonts from Google Fonts, which involves browser requests to Google; visiting the website is separate from using the mobile App.</p>
 
-    <h2>4. Location and Maps</h2>
-    <p>Location access is optional. If you turn on "Use current location for deadhead," iOS will ask for location permission. HaulMargin uses your current location only to estimate deadhead miles to pickup. You can deny or later change location permission in iOS Settings.</p>
-    <p>Address suggestions and mileage estimates depend on Apple map, search, geocoding, and directions services. Apple may process address, location, device, and request information according to Apple's policies and system settings.</p>
-
-    <h2>5. Subscriptions and Payments</h2>
-    <p>HaulMargin Pro subscriptions are handled by Apple. Apple processes payment, billing, renewals, cancellations, refunds, trial eligibility, and subscription management through your Apple ID. HaulMargin receives entitlement information from StoreKit so the App can determine whether Pro features are active. We do not receive your full payment card information.</p>
-
-    <h2>6. Third-Party Services</h2>
-    <ul>
-      <li><strong>Apple</strong>: App Store, TestFlight, StoreKit subscriptions, current location permission, Core Location, MapKit, geocoding, directions, diagnostics, and crash reporting.</li>
-      <li><strong>Email client and provider</strong>: when you choose to send feedback, your email provider processes the email you send to support@nionlite.com.</li>
-    </ul>
-
-    <h2>7. Data Retention and Deletion</h2>
-    <p>Saved estimates remain on your device until deleted by you or removed through device/app controls. Feedback emails and support messages may be retained as needed to respond to you, maintain records, improve the App, or comply with legal obligations. Apple-provided diagnostics and transaction information may be retained according to Apple's policies and developer tools.</p>
-    <p>To request help with privacy or deletion questions, email <a href="mailto:support@nionlite.com">support@nionlite.com</a> with the subject line "HaulMargin Privacy Request."</p>
-
-    <h2>8. Your Choices</h2>
-    <ul>
-      <li>You can use HaulMargin without enabling current location.</li>
-      <li>You can manually enter route miles and tolls instead of using route estimation.</li>
-      <li>You can delete saved estimates in the App.</li>
-      <li>You can change location permission in iOS Settings.</li>
-      <li>You can manage or cancel subscriptions in Apple ID subscription settings.</li>
-      <li>You can contact us for privacy requests at support@nionlite.com.</li>
-    </ul>
-
-    <h2>9. Children's Privacy</h2>
-    <p>HaulMargin is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us personal information, contact us and we will take appropriate steps.</p>
-
-    <h2>10. International Processing</h2>
-    <p>NiONlite is based in the United States. Apple and other service providers may process information in the United States and other countries where they operate.</p>
-
-    <h2>11. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. When we make material changes, we will update the "Last updated" date and, where appropriate, provide notice in the App or on our website.</p>
+    <h2>9. Updates</h2>
+    <p>We may revise this policy as features or practices change. We will update the date above and provide additional notice where required. Store privacy labels and Google Play Data safety disclosures should be read alongside this policy; they describe the relevant platform release.</p>
 
     <h2>Contact Us</h2>
     <div class="contact-box">
-      <p><strong>NiONlite LLC</strong></p>
-      <p>United States</p>
+      <p><strong>NiONlite LLC</strong><br />United States</p>
       <p>Email: <a href="mailto:support@nionlite.com">support@nionlite.com</a></p>
       <p>Website: <a href="https://nionlite.com">nionlite.com</a></p>
+      <p>Related: <a href="haulmargin-terms.html">HaulMargin Terms of Use</a></p>
     </div>
   </main>
 
